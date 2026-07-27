@@ -33,7 +33,7 @@ A full-stack web application for managing employee records, featuring secure **U
 
 ## 📁 Folder Structure
 ```
-PRODIGY_FS_02/
+  /
 ├── models/
 │ ├── Employee.js
 │ └── User.js
@@ -57,5 +57,4 @@ PRODIGY_FS_02/
 
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/modijiyash/PRODIGY_FS_02.git
-cd PRODIGY_FS_02
+git clone https://github.com/Shubham-Hinge/Employee-Management-System.git
